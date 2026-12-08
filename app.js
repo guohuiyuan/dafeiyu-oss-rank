@@ -1,4 +1,6 @@
 (function () {
+  const DATA_VER = "20261208-3";
+
   const state = {
     episodes: [],
     currentId: null,
@@ -51,13 +53,20 @@
       renderMainList();
     });
 
-    const res = await fetch("data/episodes.json");
+    const res = await fetch(`data/episodes.json?v=${DATA_VER}`, { cache: "no-cache" });
     state.episodes = await res.json();
 
     const totalMain = state.episodes.reduce((acc, e) => acc + (e.mainCount || 0), 0);
     const totalApp = state.episodes.reduce((acc, e) => acc + (e.ossAppendixCount || 0) + (e.supplementCount || 0), 0);
     document.getElementById("total-projects-badge").textContent =
       `已归档 ${state.episodes.length} 期 · ${totalMain + totalApp} 款开源项目`;
+
+    window.addEventListener("hashchange", () => {
+      const hid = location.hash.replace("#", "").trim();
+      if (hid && hid !== state.currentId && state.episodes.some((e) => e.id === hid)) {
+        selectEpisode(hid);
+      }
+    });
 
     const hashId = location.hash.replace("#", "").trim();
     const initial = state.episodes.find((e) => e.id === hashId) || state.episodes[0];
@@ -97,7 +106,7 @@
     let ep = state.dataCache.get(id);
     if (!ep) {
       const meta = state.episodes.find((e) => e.id === id);
-      const res = await fetch(meta.dataFile);
+      const res = await fetch(`${meta.dataFile}?v=${DATA_VER}`, { cache: "no-cache" });
       ep = await res.json();
       state.dataCache.set(id, ep);
     }
