@@ -22,16 +22,15 @@
     "issue": "#01",
     "title": "Snipaste 开源截图替代品总榜",
     "shortTitle": "开源截图贴图神器",
-    "collectedAt": "2026-12-07 21:40",
+    "collectedAt": "2026-12-08",
     "cover": "assets/covers/ep01-cover.png",
-    "mainCount": 14,
-    "ossAppendixCount": 8,
+    "mainCount": 17,
+    "ossAppendixCount": 13,
     "closedCount": 4,
-    "supplementCount": 8,
     "champion": {
       "name": "ShareX",
       "repo": "ShareX/ShareX",
-      "score": 0
+      "score": 735333
     },
     "dataFile": "data/ep01.json",
     "csvFile": "data/ep01.csv"
