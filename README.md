@@ -49,3 +49,7 @@ B 站互动分 = round(播放 × 修正A + 赞×10 + 币×20 + 藏×20 + 评×30
 
 - 看板娘「大肥鱼」动作素材：[hunmer/aboutme-pets](https://github.com/hunmer/aboutme-pets)
 - 榜单形态与修正倍率设计致敬经典栏目：《周刊哔哩哔哩排行榜》
+
+## 开源协议
+
+本项目基于 **[GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE)** 开源。
