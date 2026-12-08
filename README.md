@@ -8,10 +8,10 @@
 
 ## 已发布期数
 
-| 期数 | 主题 | 主榜数量 | 开源遗珠 | 冠军项目 | 数据下载 |
-|:---:|---|---:|---:|---|---|
-| **#02** | 支持 B 站音源的开源音乐神器总榜 | 23 款 | 6 款 | **NeriPlayer 音理**（1,744,474 分） | [ep02.json](data/ep02.json) · [ep02.csv](data/ep02.csv) |
-| **#01** | Snipaste 开源截图替代品总榜 | 17 款 | 13 款 | **ShareX**（735,333 分） | [ep01.json](data/ep01.json) · [ep01.csv](data/ep01.csv) |
+| 期数 | 主题 | B 站正片 | 主榜数量 | 开源遗珠 | 冠军项目 | 数据下载 |
+|:---:|---|---|---:|---:|---|---|
+| **#02** | 支持 B 站音源的开源音乐神器总榜 | [BV1ELkozmE2S](https://www.bilibili.com/video/BV1ELkozmE2S) | 23 款 | 6 款 | **NeriPlayer 音理**（1,744,474 分） | [ep02.json](data/ep02.json) · [ep02.csv](data/ep02.csv) |
+| **#01** | Snipaste 开源截图替代品总榜 | [BV18Mk9zREqx](https://www.bilibili.com/video/BV18Mk9zREqx) | 17 款 | 13 款 | **ShareX**（735,333 分） | [ep01.json](data/ep01.json) · [ep01.csv](data/ep01.csv) |
 
 ## 公开双维计分公式
 

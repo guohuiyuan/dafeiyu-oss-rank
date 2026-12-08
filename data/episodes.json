@@ -15,7 +15,9 @@
       "score": 0
     },
     "dataFile": "data/ep02.json",
-    "csvFile": "data/ep02.csv"
+    "csvFile": "data/ep02.csv",
+    "videoBvid": "BV1ELkozmE2S",
+    "videoUrl": "https://www.bilibili.com/video/BV1ELkozmE2S"
   },
   {
     "id": "ep01",
@@ -33,6 +35,8 @@
       "score": 735333
     },
     "dataFile": "data/ep01.json",
-    "csvFile": "data/ep01.csv"
+    "csvFile": "data/ep01.csv",
+    "videoBvid": "BV18Mk9zREqx",
+    "videoUrl": "https://www.bilibili.com/video/BV18Mk9zREqx"
   }
 ]

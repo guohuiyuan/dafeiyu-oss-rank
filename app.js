@@ -120,11 +120,25 @@
       .reduce((a, p) => a + p.items.length, 0);
     const top1 = ep.mainRank[0];
     const el = document.getElementById("episode-banner");
+    const coverBlock = ep.videoUrl
+      ? `<a class="ep-cover-link" href="${esc(ep.videoUrl)}" target="_blank" rel="noopener" title="前往 B 站观看本期正片">
+          <img class="ep-cover" src="${esc(ep.cover)}" alt="${esc(ep.subtitle)}" />
+          <span class="ep-cover-play">▶ B站看正片 ${esc(ep.videoBvid || "")}</span>
+        </a>`
+      : `<img class="ep-cover" src="${esc(ep.cover)}" alt="${esc(ep.subtitle)}" />`;
+
     el.innerHTML = `
-      <img class="ep-cover" src="${esc(ep.cover)}" alt="${esc(ep.subtitle)}" />
+      ${coverBlock}
       <div class="ep-info">
-        <h2>${esc(ep.brandTitle)} ${esc(ep.issue)} · ${esc(ep.subtitle)}</h2>
-        <p class="ep-desc">${esc(ep.mission)} · 数据采集于 <strong>${esc(ep.collectedAt)}</strong></p>
+        <div class="ep-head-row">
+          <h2>${esc(ep.brandTitle)} ${esc(ep.issue)} · ${esc(ep.subtitle)}</h2>
+          ${
+            ep.videoUrl
+              ? `<a class="btn-bili-watch" href="${esc(ep.videoUrl)}" target="_blank" rel="noopener">▶ B站看本期正片 (${esc(ep.videoBvid)})</a>`
+              : ""
+          }
+        </div>
+        <p class="ep-desc">${esc(ep.mission)} · 数据更新于 <strong>${esc(ep.collectedAt)}</strong></p>
         <div class="kpi-strip">
           <div class="kpi-box">
             <div class="kpi-label">主榜入围</div>
@@ -147,6 +161,7 @@
     `;
 
     document.getElementById("export-links").innerHTML = `
+      ${ep.videoUrl ? `<a class="pill-link" href="${esc(ep.videoUrl)}" target="_blank" rel="noopener">▶ B站正片 (${esc(ep.videoBvid)})</a>` : ""}
       <a class="pill-link" href="${esc(meta.dataFile)}" download>⬇ 下载 JSON</a>
       <a class="pill-link" href="${esc(meta.csvFile)}" download>⬇ 下载 CSV (Excel)</a>
     `;
