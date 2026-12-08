@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>大肥鱼开源榜 · GitHub × B站 双维公开开源排行榜</title>
+  <meta name="description" content="在大造轮子时代，按领域统计出观众心目中最好的开源项目。GitHub 开源分 + B站互动分双维透明算分，提供全部历史榜单数据与 CSV/JSON 下载。" />
+  <link rel="icon" type="image/webp" href="assets/mascot/dafeiyu.webp" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-hero">
+    <div class="container hero-inner">
+      <div class="brand-row">
+        <img class="mascot-avatar" src="assets/mascot/dafeiyu.webp" alt="大肥鱼开源榜看板娘" width="76" height="76" />
+        <div class="brand-copy">
+          <div class="brand-badges">
+            <span class="badge badge-gold">大肥鱼开源榜</span>
+            <span class="badge badge-glass">GitHub × B站 双维算分</span>
+            <span class="badge badge-glass" id="total-projects-badge">加载中...</span>
+          </div>
+          <h1>在大造轮子时代，找到观众心目中最好的开源项目</h1>
+          <p class="hero-sub">致敬《周刊哔哩哔哩排行榜》，所有主榜数据、单项目代表视频、修正倍率与开源遗珠全量公开可查。</p>
+        </div>
+        <div class="hero-actions">
+          <button type="button" class="btn btn-light" id="formula-toggle" aria-expanded="false">
+            <span class="btn-icon">📐</span> 查看计分公式
+          </button>
+          <a class="btn btn-outline-light" href="https://github.com/guohuiyuan/dafeiyu-oss-rank" target="_blank" rel="noopener">
+            GitHub 仓库
+          </a>
+        </div>
+      </div>
+
+      <section class="formula-drawer" id="formula-drawer" hidden>
+        <div class="formula-grid">
+          <div class="formula-card">
+            <div class="formula-kicker">综合总分</div>
+            <div class="formula-eq">总分 = <span class="text-gold">GitHub 开源分</span> + <span class="text-cyan">B站互动分</span></div>
+            <p class="formula-note">同时衡量开源社区代码沉淀与 B 站真实中文用户热度，避免纯英文万星冷门或纯营销号刷量单维碾压。</p>
+          </div>
+          <div class="formula-card">
+            <div class="formula-kicker">GitHub 开源分</div>
+            <div class="formula-eq">(Star × 10 + Fork × 25) × 修正G</div>
+            <div class="formula-sub">修正G = min(1, (30,000 + Star) / (2 × Star))</div>
+            <p class="formula-note">Star 超过 30,000 后触发平滑修正，给高口碑新秀留出逆袭空间。</p>
+          </div>
+          <div class="formula-card">
+            <div class="formula-kicker">B 站互动分（单项目最高分专题视频）</div>
+            <div class="formula-eq">播放×修正A + 赞×10 + 币×20 + 藏×20 + 评×30 + 享×20 + 弹×10</div>
+            <div class="formula-sub">修正A = min(1, (100,000 + 播放) / (2 × 播放))</div>
+            <p class="formula-note">排除多软件合集盘点，仅采信单项目专题视频；收藏、投币与评论高权重体现真实实用价值。</p>
+          </div>
+        </div>
+      </section>
+
+      <nav class="episode-switcher" id="episode-switcher" aria-label="期数切换"></nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="episode-banner" id="episode-banner"></section>
+
+    <section class="section-block" id="podium-section">
+      <div class="section-head">
+        <h2>🏆 终极殿堂 TOP 3</h2>
+        <span class="section-meta" id="podium-meta"></span>
+      </div>
+      <div class="podium-grid" id="podium-grid"></div>
+    </section>
+
+    <section class="section-block" id="ranking-section">
+      <div class="section-head">
+        <h2>📊 主榜完整排名</h2>
+        <div class="export-links" id="export-links"></div>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <input type="search" id="search-input" placeholder="搜索项目名、owner/repo、语言、UP主或功能标签..." autocomplete="off" />
+        </div>
+        <div class="filter-pills" id="filter-pills" role="group" aria-label="按类型筛选"></div>
+        <div class="sort-wrap">
+          <label for="sort-select">排序</label>
+          <select id="sort-select">
+            <option value="rank">默认总分排名</option>
+            <option value="githubScore">GitHub 开源分</option>
+            <option value="biliScore">B 站互动分</option>
+            <option value="stars">GitHub Stars</option>
+            <option value="view">B 站播放量</option>
+            <option value="favorite">B 站收藏量</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="result-summary" id="result-summary"></div>
+      <div class="rank-list" id="rank-list"></div>
+    </section>
+
+    <section class="section-block" id="appendix-section">
+      <div class="section-head">
+        <h2>💎 场外附页与补漏名单</h2>
+        <div class="appendix-tabs" id="appendix-tabs" role="tablist"></div>
+      </div>
+      <div class="appendix-content" id="appendix-content"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>大肥鱼开源榜</strong> · 公开双维开源排行榜数据归档
+        <div class="footer-note">
+          看板娘「大肥鱼」动作素材致谢 <a href="https://github.com/hunmer/aboutme-pets" target="_blank" rel="noopener">hunmer/aboutme-pets</a> · 栏目形态致敬《周刊哔哩哔哩排行榜》
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="data/episodes.json" target="_blank">episodes.json</a>
+        <a href="https://github.com/guohuiyuan/dafeiyu-oss-rank/issues" target="_blank" rel="noopener">提交漏榜项目 / 纠偏</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

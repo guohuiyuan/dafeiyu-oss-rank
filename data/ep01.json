@@ -1,0 +1,856 @@
+{
+  "id": "ep01",
+  "brandTitle": "大肥鱼开源榜",
+  "issue": "#01",
+  "subtitle": "Snipaste 开源替代品专场（截图 · 贴图 · 长截图 · OCR）",
+  "mission": "在大造轮子时代，统计出每个领域观众心目中最好的开源项目",
+  "collectedAt": "2026-12-07 21:40",
+  "cover": "assets/covers/ep01-cover.png",
+  "mainRank": [
+    {
+      "rank": 1,
+      "name": "ShareX",
+      "repo": "ShareX/ShareX",
+      "githubUrl": "https://github.com/ShareX/ShareX",
+      "lang": "C#",
+      "license": "GPL-3.0",
+      "updatedAt": "2026-11-30",
+      "stars": 41817,
+      "forks": 4149,
+      "score": 0,
+      "githubScore": 0,
+      "biliScore": 0,
+      "corrG": 1.0,
+      "corrA": 1.0,
+      "subRanks": {
+        "star": 2,
+        "view": 1,
+        "favorite": 1
+      },
+      "sourceTag": "GitHub高星",
+      "specs": "Windows · 老牌全能 · 自动化工作流",
+      "features": [
+        "截图",
+        "钉图",
+        "长截图",
+        "OCR",
+        "工作流"
+      ],
+      "detail": "支持区域截图、桌面钉图（Pin to Screen）、滚动长截图、离线 OCR 与录屏，还能一键加边框并自动上传图床；功能深度拉满，是极客与重度办公用户的开源截图宗师。",
+      "icon": "assets/icons/ep01/main_sharex.png",
+      "bili": {
+        "bvid": "BV1Fe4y1Z7ye",
+        "url": "https://www.bilibili.com/video/BV1Fe4y1Z7ye",
+        "title": "Windows 上的开源截图工具，试试 ShareX。",
+        "author": "Topbook",
+        "pubDate": "2022-08-24 10:48",
+        "view": 113212,
+        "like": 3909,
+        "coin": 954,
+        "favorite": 5133,
+        "reply": 350,
+        "share": 368,
+        "danmaku": 177
+      }
+    },
+    {
+      "rank": 2,
+      "name": "Umi-OCR",
+      "repo": "hiroi-sora/Umi-OCR",
+      "githubUrl": "https://github.com/hiroi-sora/Umi-OCR",
+      "lang": "Python",
+      "license": "MIT",
+      "updatedAt": "2025-11-20",
+      "stars": 49290,
+      "forks": 4818,
+      "score": 0,
+      "githubScore": 0,
+      "biliScore": 0,
+      "corrG": 1.0,
+      "corrA": 1.0,
+      "subRanks": {
+        "star": 1,
+        "view": 2,
+        "favorite": 2
+      },
+      "sourceTag": "GitHub高星",
+      "specs": "Windows / Linux · 离线免费 · 批处理",
+      "features": [
+        "截屏OCR",
+        "离线免费",
+        "去水印",
+        "批处理"
+      ],
+      "detail": "4.9 万星国产开源离线 OCR 霸主，支持截屏秒提文字、排除页眉页脚水印、批量识图与二维码解析；精准补齐 Snipaste 免费版缺失离线 OCR 的最大短板。",
+      "icon": "assets/icons/ep01/main_umi_ocr.png",
+      "bili": {
+        "bvid": "BV1Nb421z7jy",
+        "url": "https://www.bilibili.com/video/BV1Nb421z7jy",
+        "title": "秒杀微信效果！开源免费图片转文字OCR工具，支持批量识别，一键提取图片文字Umi-OCR",
+        "author": "资源汇社区",
+        "pubDate": "2024-05-19 15:15",
+        "view": 92031,
+        "like": 1670,
+        "coin": 962,
+        "favorite": 2372,
+        "reply": 208,
+        "share": 459,
+        "danmaku": 8
+      }
+    },
+    {
+      "rank": 3,
+      "name": "Flameshot",
+      "repo": "flameshot-org/flameshot",
+      "githubUrl": "https://github.com/flameshot-org/flameshot",
+      "lang": "C++",
+      "license": "GPL-3.0",
+      "updatedAt": "2026-12-07",
+      "stars": 31829,
+      "forks": 2159,
+      "score": 0,
+      "githubScore": 0,
+      "biliScore": 0,
+      "corrG": 1.0,
+      "corrA": 1.0,
+      "subRanks": {
+        "star": 3,
+        "view": 5,
+        "favorite": 10
+      },
+      "sourceTag": "GitHub高星",
+      "specs": "Win / macOS / Linux · 跨平台 · 环形标注",
+      "features": [
+        "截图标注",
+        "桌面贴图",
+        "跨平台"
+      ],
+      "detail": "3.1 万星跨平台开源截图经典，独创围绕选区的环形标注工具栏，框选后无需切窗口即可完成箭头、序号、马赛克与桌面贴图，顺手度直逼 Snipaste。",
+      "icon": "assets/icons/ep01/main_flameshot.png",
+      "bili": {
+        "bvid": "BV1hV411H7Sf",
+        "url": "https://www.bilibili.com/video/BV1hV411H7Sf",
+        "title": "「ArchClip」 Flameshot 火焰截图安装与配置简明指南 | archlinux",
+        "author": "ice-kylin",
+        "pubDate": "2021-04-11 19:12",
+        "view": 7416,
+        "like": 34,
+        "coin": 13,
+        "favorite": 22,
+        "reply": 8,
+        "share": 0,
+        "danmaku": 0
+      }
+    },
+    {
+      "rank": 4,
+      "name": "SnowShot",
+      "repo": "mg-chao/snow-shot",
+      "githubUrl": "https://github.com/mg-chao/snow-shot",
+      "lang": "C++/Rust",
+      "license": "OSS",
+      "updatedAt": "2026-12-07",
+      "stars": 8370,
+      "forks": 572,
+      "score": 0,
+      "githubScore": 0,
+      "biliScore": 0,
+      "corrG": 1.0,
+      "corrA": 1.0,
+      "subRanks": {
+        "star": 4,
+        "view": 4,
+        "favorite": 4
+      },
+      "sourceTag": "评论区推荐",
+      "specs": "Windows / macOS · 评论区强推 · AI 增强",
+      "features": [
+        "截图贴图",
+        "长截图",
+        "AI OCR",
+        "录屏"
+      ],
+      "detail": "原视频评论区呼声最高的国产全能截图新秀，将贴图、滚动长截图、离线 OCR、AI 对话翻译与录屏融为一体；界面现代顺滑，本次夺得国产全能截图第一。",
+      "icon": "assets/icons/ep01/main_snowshot.png",
+      "bili": {
+        "bvid": "BV1M2eFzDEfS",
+        "url": "https://www.bilibili.com/video/BV1M2eFzDEfS",
+        "title": "截图赛道内卷加剧！新秀Ai截图神器来了， 开源免费，内置AI翻译、对话、OCR录屏等， Snow Shot",
+        "author": "资源汇社区",
+        "pubDate": "2025-08-19 15:22",
+        "view": 9229,
+        "like": 219,
+        "coin": 46,
+        "favorite": 366,
+        "reply": 55,
+        "share": 20,
+        "danmaku": 2
+      }
+    },
+    {
+      "rank": 5,
+      "name": "eSearch",
+      "repo": "xushengfeng/eSearch",
+      "githubUrl": "https://github.com/xushengfeng/eSearch",
+      "lang": "TypeScript",
+      "license": "GPL-3.0",
+      "updatedAt": "2026-11-20",
+      "stars": 7590,
+      "forks": 539,
+      "score": 0,
+      "githubScore": 0,
+      "biliScore": 0,
+      "corrG": 1.0,
+      "corrA": 1.0,
+      "subRanks": {
+        "star": 5,
+        "view": 6,
+        "favorite": 5
+      },
+      "sourceTag": "GitHub高星",
+      "specs": "Win / macOS / Linux · 万向长截图 · 离线OCR",
+      "features": [
+        "万向长截图",
+        "贴图",
+        "离线OCR",
+        "以图搜图"
+      ],
+      "detail": "国产高星跨平台全能截屏神器，主打“截屏+离线OCR+以图搜图+桌面贴图+万向滚动长截图”一条龙；支持横向与纵向任意拼接长图，截完即搜即译。",
+      "icon": "assets/icons/ep01/main_esearch.png",
+      "bili": {
+        "bvid": "BV1EiG36hEzK",
+        "url": "https://www.bilibili.com/video/BV1EiG36hEzK",
+        "title": "截屏·OCR·翻译·搜图·录屏·贴图，一个开源软件全搞定｜eSearch",
+        "author": "AI技术投降派",
+        "pubDate": "2026-08-01 15:09",
+        "view": 4391,
+        "like": 64,
+        "coin": 11,
+        "favorite": 295,
+        "reply": 18,
+        "share": 26,
+        "danmaku": 4
+      }
+    },
+    {
+      "rank": 6,
+      "name": "Greenshot",
+      "repo": "greenshot/greenshot",
+      "githubUrl": "https://github.com/greenshot/greenshot",
+      "lang": "C#",
+      "license": "GPL-3.0",
+      "updatedAt": "2026-12-06",
+      "stars": 5317,
+      "forks": 725,
+      "score": 0,
+      "githubScore": 0,
+      "biliScore": 0,
+      "corrG": 1.0,
+      "corrA": 1.0,
+      "subRanks": {
+        "star": 6,
+        "view": 8,
+        "favorite": 11
+      },
+      "sourceTag": "GitHub高星",
+      "specs": "Windows · 极轻内存 · 经典常青树",
+      "features": [
+        "区域截图",
+        "快速标注",
+        "轻量开源"
+      ],
+      "detail": "风靡多年的 Windows 轻量化开源截图标注软件，自带像素级放大镜选区与内置编辑器，支持一键发送到 Office 或直接复制；仅以 5,334 分微弱优势领先 Tools3000。",
+      "icon": "assets/icons/ep01/main_greenshot.png",
+      "bili": {
+        "bvid": "BV125411t7qc",
+        "url": "https://www.bilibili.com/video/BV125411t7qc",
+        "title": "最好用的开源截屏软件-Greenshot",
+        "author": "开源大世界",
+        "pubDate": "2020-04-15 17:08",
+        "view": 2389,
+        "like": 24,
+        "coin": 3,
+        "favorite": 18,
+        "reply": 1,
+        "share": 1,
+        "danmaku": 1
+      }
+    },
+    {
+      "rank": 7,
+      "name": "Tools3000",
+      "repo": "yuan278501381/Tools3000",
+      "githubUrl": "https://github.com/yuan278501381/Tools3000",
+      "lang": "C++/Rust",
+      "license": "GPL-3.0",
+      "updatedAt": "2026-12-07",
+      "stars": 821,
+      "forks": 69,
+      "score": 0,
+      "githubScore": 0,
+      "biliScore": 0,
+      "corrG": 1.0,
+      "corrA": 1.0,
+      "subRanks": {
+        "star": 10,
+        "view": 3,
+        "favorite": 3
+      },
+      "sourceTag": "本期种子",
+      "specs": "Win10/11 · C++20/Rust · 约 7.6MB 待机",
+      "features": [
+        "7.6MB微内核",
+        "贴图",
+        "离线OCR",
+        "28合1"
+      ],
+      "detail": "本期种子项目！28 种桌面工具集于原生微内核，截图端完整覆盖贴图置顶、滚动长截图、8 语种离线 OCR 与原位翻译；仅 821 星凭 B 站 1,444 收藏黑马冲进前七。",
+      "icon": "assets/icons/ep01/main_tools3000.png",
+      "bili": {
+        "bvid": "BV1e5CwzXEzc",
+        "url": "https://www.bilibili.com/video/BV1e5CwzXEzc",
+        "title": "Snipaste可以卸了！28款神器合体才占7.6MB，Tools3000太狠了",
+        "author": "小锅饭Official",
+        "pubDate": "2026-12-05 23:00",
+        "view": 19455,
+        "like": 430,
+        "coin": 100,
+        "favorite": 1444,
+        "reply": 92,
+        "share": 82,
+        "danmaku": 10
+      }
+    },
+    {
+      "rank": 8,
+      "name": "Text-Grab",
+      "repo": "TheJoeFin/Text-Grab",
+      "githubUrl": "https://github.com/TheJoeFin/Text-Grab",
+      "lang": "C#",
+      "license": "MIT",
+      "updatedAt": "2026-12-06",
+      "stars": 5114,
+      "forks": 340,
+      "score": 0,
+      "githubScore": 0,
+      "biliScore": 0,
+      "corrG": 1.0,
+      "corrA": 1.0,
+      "subRanks": {
+        "star": 7,
+        "view": 14,
+        "favorite": 13
+      },
+      "sourceTag": "GitHub高星",
+      "specs": "Windows 原生 · 屏幕取字 · 表格直出",
+      "features": [
+        "截屏取字",
+        "表格提取",
+        "Windows原生"
+      ],
+      "detail": "专为“网页禁止复制 / 图片文字提取”打造的 Windows 开源利器，框选任意屏幕区域秒变纯文本，更支持结构化识别表格直接粘贴进 Excel，后台零负担。",
+      "icon": "assets/icons/ep01/main_text_grab.png",
+      "bili": {
+        "bvid": "BV1T1ez6yEXb",
+        "url": "https://www.bilibili.com/video/BV1T1ez6yEXb",
+        "title": "禁止复制？截图秒变文字与表格！开源屏幕取词神兵 Text Grab 深度体验",
+        "author": "宝藏工具侦探",
+        "pubDate": "2026-09-20 19:24",
+        "view": 143,
+        "like": 2,
+        "coin": 0,
+        "favorite": 14,
+        "reply": 0,
+        "share": 1,
+        "danmaku": 0
+      }
+    },
+    {
+      "rank": 9,
+      "name": "Ksnip",
+      "repo": "ksnip/ksnip",
+      "githubUrl": "https://github.com/ksnip/ksnip",
+      "lang": "C++",
+      "license": "GPL-3.0",
+      "updatedAt": "2026-10-21",
+      "stars": 3398,
+      "forks": 263,
+      "score": 0,
+      "githubScore": 0,
+      "biliScore": 0,
+      "corrG": 1.0,
+      "corrA": 1.0,
+      "subRanks": {
+        "star": 8,
+        "view": 12,
+        "favorite": 12
+      },
+      "sourceTag": "GitHub高星",
+      "specs": "Win / macOS / Linux · 标注贴图 · 加水印",
+      "features": [
+        "跨平台",
+        "截图标注",
+        "贴图水印"
+      ],
+      "detail": "老牌跨平台开源截图标注与贴图工具，内置序号标号、模糊打码与自定义水印功能；尤其在 Linux Wayland 环境下兼容性极稳，是 Flameshot 之外的可靠主力。",
+      "icon": "assets/icons/ep01/main_ksnip.svg",
+      "bili": {
+        "bvid": "BV1DimjBUE5P",
+        "url": "https://www.bilibili.com/video/BV1DimjBUE5P",
+        "title": "截屏软件ksnip在wayland上能用,flameshot火焰截屏暂未能用,wayland目前兼容还未很好",
+        "author": "跨平台全软件",
+        "pubDate": "2025-12-12 12:17",
+        "view": 814,
+        "like": 14,
+        "coin": 0,
+        "favorite": 15,
+        "reply": 8,
+        "share": 1,
+        "danmaku": 0
+      }
+    },
+    {
+      "rank": 10,
+      "name": "截图吧 jietuba",
+      "repo": "1003129155/jietuba",
+      "githubUrl": "https://github.com/1003129155/jietuba",
+      "lang": "C++",
+      "license": "MIT",
+      "updatedAt": "2026-12-07",
+      "stars": 631,
+      "forks": 73,
+      "score": 0,
+      "githubScore": 0,
+      "biliScore": 0,
+      "corrG": 1.0,
+      "corrA": 1.0,
+      "subRanks": {
+        "star": 12,
+        "view": 7,
+        "favorite": 6
+      },
+      "sourceTag": "GitHub同类",
+      "specs": "Windows · C++ 开源 · 钉图二次编辑",
+      "features": [
+        "滚动长截图",
+        "钉图编辑",
+        "OCR",
+        "GIF"
+      ],
+      "detail": "仅 631 星凭 B 站高播放反杀 SnowAir（赢 564 分）！支持智能窗口选区、滚动长截图、钉图后继续二次标注与马赛克、本地 OCR 翻译及 GIF 录制。",
+      "icon": "assets/icons/ep01/main_jietubajietuba.png",
+      "bili": {
+        "bvid": "BV1UahZ6sEzW",
+        "url": "https://www.bilibili.com/video/BV1UahZ6sEzW",
+        "title": "夯爆了！！GitHub上可以替代付费的APP，jietuba这是一款把截图、标注、钉图、OCR文字识别和截图翻译整合到一起的 Windows 截图软件",
+        "author": "次元游戏馆",
+        "pubDate": "2026-09-24 03:02",
+        "view": 3900,
+        "like": 68,
+        "coin": 15,
+        "favorite": 177,
+        "reply": 10,
+        "share": 16,
+        "danmaku": 0
+      }
+    },
+    {
+      "rank": 11,
+      "name": "SnowAir",
+      "repo": "CM-idea/SnowAir",
+      "githubUrl": "https://github.com/CM-idea/SnowAir",
+      "lang": "C++",
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-07",
+      "stars": 1096,
+      "forks": 100,
+      "score": 0,
+      "githubScore": 0,
+      "biliScore": 0,
+      "corrG": 1.0,
+      "corrA": 1.0,
+      "subRanks": {
+        "star": 9,
+        "view": 11,
+        "favorite": 8
+      },
+      "sourceTag": "评论区推荐",
+      "specs": "Windows · 5MB 单文件 C++ · 评论区推荐",
+      "features": [
+        "5MB单文件",
+        "高颜值UI",
+        "贴图",
+        "晾衣架"
+      ],
+      "detail": "评论区两次点名的高颜值平替！单文件仅约 5MB 免安装，整合截图、贴图、长截图、录屏与离线识别，更独具特色的内置“屏幕顶部晾衣架”插件暂存截图。",
+      "icon": "assets/icons/ep01/main_snowair.png",
+      "bili": {
+        "bvid": "BV1vk1Mz1Eae",
+        "url": "https://www.bilibili.com/video/BV1vk1Mz1Eae",
+        "title": "真的顶！GitHub免费开源！SnowAir 轻雪一个单文件 exe，双击就能用，把区域截图、长截图、录屏、贴图、文字识别和翻译收在一起，不用安装，省心好用！",
+        "author": "阿羽爱分享",
+        "pubDate": "2026-11-29 06:00",
+        "view": 1001,
+        "like": 17,
+        "coin": 2,
+        "favorite": 76,
+        "reply": 10,
+        "share": 6,
+        "danmaku": 0
+      }
+    },
+    {
+      "rank": 12,
+      "name": "MarkShot",
+      "repo": "jswysnemc/mark-shot",
+      "githubUrl": "https://github.com/jswysnemc/mark-shot",
+      "lang": "Rust",
+      "license": "MIT",
+      "updatedAt": "2026-12-04",
+      "stars": 522,
+      "forks": 57,
+      "score": 0,
+      "githubScore": 0,
+      "biliScore": 0,
+      "corrG": 1.0,
+      "corrA": 1.0,
+      "subRanks": {
+        "star": 14,
+        "view": 9,
+        "favorite": 7
+      },
+      "sourceTag": "GitHub同类",
+      "specs": "Linux / Windows · Rust 原生 · 轻量现代",
+      "features": [
+        "Rust原生",
+        "标注贴图",
+        "本地OCR"
+      ],
+      "detail": "Rust 编写的新生代原生截图工具，启动飞快且低内存占用，支持压感画笔标注、悬浮贴图、滚动长截图与本地离线 OCR，深受跨平台极客用户青睐。",
+      "icon": "assets/icons/ep01/main_markshot.png",
+      "bili": {
+        "bvid": "BV1XMV66KEF7",
+        "url": "https://www.bilibili.com/video/BV1XMV66KEF7",
+        "title": "mark-shot更新! 你在Linux上截图工具的新选择",
+        "author": "Snemc",
+        "pubDate": "2026-06-02 23:30",
+        "view": 1807,
+        "like": 74,
+        "coin": 32,
+        "favorite": 91,
+        "reply": 27,
+        "share": 7,
+        "danmaku": 0
+      }
+    },
+    {
+      "rank": 13,
+      "name": "SnipLite",
+      "repo": "MrTangLuyao/sniplite",
+      "githubUrl": "https://github.com/MrTangLuyao/sniplite",
+      "lang": "Assembly/C",
+      "license": "OSS",
+      "updatedAt": "2026-12-07",
+      "stars": 733,
+      "forks": 69,
+      "score": 0,
+      "githubScore": 0,
+      "biliScore": 0,
+      "corrG": 1.0,
+      "corrA": 1.0,
+      "subRanks": {
+        "star": 11,
+        "view": 13,
+        "favorite": 9
+      },
+      "sourceTag": "GitHub同类",
+      "specs": "Windows · 汇编 + C · 极限体积与速度",
+      "features": [
+        "汇编+C",
+        "极限轻量",
+        "贴图长截图"
+      ],
+      "detail": "全场最硬核技术奇观！使用汇编与 C 语言打造出极致小巧的截图工具，毫秒级冷启动却依然支持桌面贴图、滚动长截图、本地 OCR 与按需加载的插件系统。",
+      "icon": "assets/icons/ep01/main_sniplite.png",
+      "bili": {
+        "bvid": "BV1BnyEz2E6P",
+        "url": "https://www.bilibili.com/video/BV1BnyEz2E6P",
+        "title": "【开源更新】SnipLite v0.3.16 实机演示｜长截图、插件管理与工具栏自定义",
+        "author": "GxDong_",
+        "pubDate": "2026-11-23 04:29",
+        "view": 509,
+        "like": 17,
+        "coin": 7,
+        "favorite": 30,
+        "reply": 9,
+        "share": 1,
+        "danmaku": 0
+      }
+    },
+    {
+      "rank": 14,
+      "name": "SunnyCapturer",
+      "repo": "XMuli/SunnyCapturer",
+      "githubUrl": "https://github.com/XMuli/SunnyCapturer",
+      "lang": "C++",
+      "license": "OSS",
+      "updatedAt": "2026-11-30",
+      "stars": 619,
+      "forks": 28,
+      "score": 0,
+      "githubScore": 0,
+      "biliScore": 0,
+      "corrG": 1.0,
+      "corrA": 1.0,
+      "subRanks": {
+        "star": 13,
+        "view": 10,
+        "favorite": 14
+      },
+      "sourceTag": "GitHub同类",
+      "specs": "跨平台 · C++ · 致敬 Snipaste",
+      "features": [
+        "类Snipaste",
+        "贴图",
+        "离线OCR"
+      ],
+      "detail": "专门对标 Snipaste 体验开发的开源截图软件，界面简洁清爽，集成桌面钉图、图片翻译、本地离线 OCR 与 GIF 录制（仓库现已归档，仍具参考价值）。",
+      "icon": "assets/icons/ep01/main_sunnycapturer.png",
+      "bili": {
+        "bvid": "BV1c4421c7Hy",
+        "url": "https://www.bilibili.com/video/BV1c4421c7Hy",
+        "title": "SunnyCapturer 2.0  是一款简洁且漂亮的截图的软件工具，支持\"图片翻译\"和 \"OCR 本地提取文本\"",
+        "author": "偕臧x",
+        "pubDate": "2024-02-19 18:00",
+        "view": 1333,
+        "like": 14,
+        "coin": 6,
+        "favorite": 4,
+        "reply": 8,
+        "share": 2,
+        "danmaku": 0
+      }
+    }
+  ],
+  "appendixPages": [
+    {
+      "pageTitle": "附页 A · 开源遗珠（B站暂无专题视频 · 不计分）",
+      "subtitle": "高星潜力股，欢迎各位 UP 主去挖！",
+      "kind": "oss_no_video",
+      "items": [
+        {
+          "name": "MacShot",
+          "repo": "sw33tLie/macshot",
+          "githubUrl": "https://github.com/sw33tLie/macshot",
+          "badge": "★ 4,496 · Swift",
+          "note": "回应评论区“有mac版吗”！原生零Electron截图+贴图+长截图+离线OCR",
+          "updatedAt": "2026-11-24",
+          "icon": "assets/icons/ep01/macshot.png"
+        },
+        {
+          "name": "NormCap",
+          "repo": "dynobo/normcap",
+          "githubUrl": "https://github.com/dynobo/normcap",
+          "badge": "★ 2,792 · Python",
+          "note": "跨平台高星截屏OCR取字工具，框哪识哪，隐私离线",
+          "updatedAt": "2026-10-21",
+          "icon": "assets/icons/ep01/normcap.png"
+        },
+        {
+          "name": "ScreenCapture",
+          "repo": "xland/ScreenCapture",
+          "githubUrl": "https://github.com/xland/ScreenCapture",
+          "badge": "★ 1,617 · C++",
+          "note": "单文件exe极轻量C++截图贴图神器，专为平替Snipaste而生",
+          "updatedAt": "2026-10-14",
+          "icon": "assets/icons/ep01/screencapture.png"
+        },
+        {
+          "name": "OhMyShot",
+          "repo": "MMFoundation/OhMyShot",
+          "githubUrl": "https://github.com/MMFoundation/OhMyShot",
+          "badge": "★ 694 · Swift",
+          "note": "macOS菜单栏零待机占用截图+贴图+标注+本地OCR",
+          "updatedAt": "2026-12-07",
+          "icon": "assets/icons/ep01/ohmyshot.png"
+        }
+      ]
+    },
+    {
+      "pageTitle": "附页 A · 开源遗珠（续 · 评论区自荐与新秀 · 不计分）",
+      "subtitle": "B站暂无专题评测视频，同样值得点个 Star",
+      "kind": "oss_no_video",
+      "items": [
+        {
+          "name": "Kiri",
+          "repo": "yuxino/Kiri",
+          "githubUrl": "https://github.com/yuxino/Kiri",
+          "badge": "★ 621 · Rust",
+          "note": "跨平台Rust原生截图、录屏与离线文字识别新秀",
+          "updatedAt": "2026-12-02",
+          "icon": "assets/icons/ep01/kiri.png"
+        },
+        {
+          "name": "PicRope",
+          "repo": "Renly1994/PicRope",
+          "githubUrl": "https://github.com/Renly1994/PicRope",
+          "badge": "★ 426 · C#",
+          "note": "呼应评论区“晾衣绳”！Windows开源截图暂存与桌面贴图工具",
+          "updatedAt": "2026-11-16",
+          "icon": "assets/icons/ep01/picrope.png"
+        },
+        {
+          "name": "EvanOCR",
+          "repo": "duyuanfu/evan-ocr",
+          "githubUrl": "https://github.com/duyuanfu/evan-ocr",
+          "badge": "★ 173 · C++",
+          "note": "项目简介直球宣战：“比Snipaste/PixPin更爽的免费截贴图OCR”",
+          "updatedAt": "2026-11-04",
+          "icon": "assets/icons/ep01/evanocr.png"
+        },
+        {
+          "name": "PureUtils (PureShot)",
+          "repo": "WangsYi/PureUtils",
+          "githubUrl": "https://github.com/WangsYi/PureUtils",
+          "badge": "★ 2 · Go · 评论区自荐",
+          "note": "BV1e5CwzXEzc评论区作者@呓丶丶自荐：纯Go零WebView“要你命3000”",
+          "updatedAt": "2026-12-07",
+          "icon": "assets/icons/ep01/pureutils.png"
+        }
+      ]
+    },
+    {
+      "pageTitle": "附页 B · 闭源标杆对照（评论区高频提及 · 不计分）",
+      "subtitle": "体验都很顶，但因闭源不参与本次开源榜单计分",
+      "kind": "closed_source",
+      "items": [
+        {
+          "name": "Snipaste",
+          "repo": "闭源免费 / Pro付费",
+          "githubUrl": "",
+          "badge": "本期标杆 · 闭源",
+          "note": "截图贴图界永远的白月光，原视频标题直接点名（免费版缺长截图/OCR）",
+          "updatedAt": "",
+          "icon": "assets/icons/ep01/snipaste.svg"
+        },
+        {
+          "name": "PixPin",
+          "repo": "闭源免费 / 会员",
+          "githubUrl": "",
+          "badge": "评论区高频 · 闭源",
+          "note": "BV1e5CwzXEzc评论区安利次数最多的Snipaste全能平替，但未开源",
+          "updatedAt": "",
+          "icon": "assets/icons/ep01/pixpin.png"
+        },
+        {
+          "name": "微信 / QQ 截图",
+          "repo": "闭源客户端内置",
+          "githubUrl": "",
+          "badge": "评论区调侃 · 闭源",
+          "note": "评论区真实吐槽：“装一堆软件，最后长截图还是顺手用微信/QQ”",
+          "updatedAt": "",
+          "icon": "assets/icons/ep01/wechat.png"
+        },
+        {
+          "name": "Shottr / FastStone",
+          "repo": "闭源商业/免费",
+          "githubUrl": "https://github.com/闭源商业/免费",
+          "badge": "经典标杆 · 闭源",
+          "note": "macOS与Windows各自极具口碑的轻量级长截图老牌神器",
+          "updatedAt": "",
+          "icon": ""
+        }
+      ]
+    }
+  ],
+  "supplement": [
+    {
+      "name": "Snapzy",
+      "repo": "duongductrong/Snapzy",
+      "githubUrl": "https://github.com/duongductrong/Snapzy",
+      "stars": 3699,
+      "lang": "Swift",
+      "bvid": "BV168a96PE5M",
+      "biliUrl": "https://www.bilibili.com/video/BV168a96PE5M",
+      "author": "Doki工具箱",
+      "note": "macOS 原生截图+录屏神器，CleanShot X 开源平替"
+    },
+    {
+      "name": "PastePlus",
+      "repo": "k7airos/PastePlus",
+      "githubUrl": "https://github.com/k7airos/PastePlus",
+      "stars": 112,
+      "lang": "Swift",
+      "bvid": "BV1aPkHzMEtU",
+      "biliUrl": "https://www.bilibili.com/video/BV1aPkHzMEtU",
+      "author": "阿康Kairos",
+      "note": "不到 5MB 的 macOS 原生截图、长截图、钉图、剪贴板与自动运镜录屏"
+    },
+    {
+      "name": "晒图 ShaiTu",
+      "repo": "weidaozhong/ShaiTu",
+      "githubUrl": "https://github.com/weidaozhong/ShaiTu",
+      "stars": 24,
+      "lang": "C#",
+      "bvid": "BV1s3ns6eEqL",
+      "biliUrl": "https://www.bilibili.com/video/BV1s3ns6eEqL",
+      "author": "衬衫的眼镜",
+      "note": "Windows 截图晾衣绳，Snipaste 钉图暂存与本地取字"
+    },
+    {
+      "name": "capcap",
+      "repo": "realskyrin/capcap",
+      "githubUrl": "https://github.com/realskyrin/capcap",
+      "stars": 1151,
+      "lang": "Swift",
+      "bvid": "",
+      "biliUrl": "",
+      "author": "",
+      "note": "macOS 原生菜单栏极简截图工具，双击 Command 极速呼出"
+    },
+    {
+      "name": "SnapX",
+      "repo": "SnapXL/SnapX",
+      "githubUrl": "https://github.com/SnapXL/SnapX",
+      "stars": 1084,
+      "lang": "C#",
+      "bvid": "",
+      "biliUrl": "",
+      "author": "",
+      "note": "ShareX 跨平台开源继任者，支持 Windows / macOS / Linux"
+    },
+    {
+      "name": "PinboardShot",
+      "repo": "agent-club/PinboardShot",
+      "githubUrl": "https://github.com/agent-club/PinboardShot",
+      "stars": 108,
+      "lang": "Swift",
+      "bvid": "",
+      "biliUrl": "",
+      "author": "",
+      "note": "本地优先的原生 macOS 截图、标注与桌面钉图工具"
+    },
+    {
+      "name": "MSnip",
+      "repo": "xy-tuoren/MSnip",
+      "githubUrl": "https://github.com/xy-tuoren/MSnip",
+      "stars": 105,
+      "lang": "Swift",
+      "bvid": "",
+      "biliUrl": "",
+      "author": "",
+      "note": "约 3MB 纯 Swift 零依赖的 Snipaste 风格 macOS 截图翻译神器"
+    },
+    {
+      "name": "MyScreenTools",
+      "repo": "luotengyuan/MyScreenTools",
+      "githubUrl": "https://github.com/luotengyuan/MyScreenTools",
+      "stars": 86,
+      "lang": "C#",
+      "bvid": "",
+      "biliUrl": "",
+      "author": "",
+      "note": "Windows 截图、贴图、取色、文字与表格识别轻量工具"
+    }
+  ]
+}
